@@ -6,10 +6,12 @@ le = less or equal). A row that breaks a constraint is rejected.
 """
 from datetime import date, datetime
 
-from pydantic import BaseModel, Field, model_validator
+from pydantic import BaseModel, ConfigDict, Field, model_validator   # CHANGED: ConfigDict added
 
 
 class ListingRecord(BaseModel):
+    model_config = ConfigDict(coerce_numbers_to_str=True)            # CHANGED: new line
+
     id: str = Field(min_length=1)
     address: str = Field(min_length=1)
     city: str = Field(min_length=1)
@@ -37,6 +39,8 @@ class ListingRecord(BaseModel):
 class HouseFeatures(BaseModel):
     """Phase 2: the inputs of ONE new house for the saved model (Predict page and `python main.py predict`).
     Same idea as ListingRecord: a wrong value is rejected with a clear message instead of crashing the model."""
+    model_config = ConfigDict(coerce_numbers_to_str=True)            # CHANGED: new line
+
     bedrooms: int = Field(ge=0, le=20)
     bathrooms: float = Field(ge=0, le=20)
     square_footage: int = Field(gt=0, le=100_000)
