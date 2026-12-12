@@ -1,0 +1,575 @@
+{
+  "extract": {
+    "endpoint": "http://127.0.0.1:8000/listings/sale",
+    "query_parameters": {
+      "limit": 500
+    },
+    "source_file": "50 CSV files mixed: house_sales_dataset_01:214, house_sales_dataset_02:147, house_sales_dataset_03:255, house_sales_dataset_04:168, house_sales_dataset_05:211, house_sales_dataset_06:135, house_sales_dataset_07:174, house_sales_dataset_08:104, house_sales_dataset_09:181, house_sales_dataset_10:234, house_sales_dataset_11:267, house_sales_dataset_12:259, house_sales_dataset_13:117, house_sales_dataset_14:197, house_sales_dataset_15:213, house_sales_dataset_16:175, house_sales_dataset_17:180, house_sales_dataset_18:252, house_sales_dataset_19:219, house_sales_dataset_20:191, house_sales_dataset_21:205, house_sales_dataset_22:243, house_sales_dataset_23:264, house_sales_dataset_24:238, house_sales_dataset_25:126, house_sales_dataset_26:304, house_sales_dataset_27:159, house_sales_dataset_28:302, house_sales_dataset_29:242, house_sales_dataset_30:169, house_sales_dataset_31:141, house_sales_dataset_32:130, house_sales_dataset_33:222, house_sales_dataset_34:126, house_sales_dataset_35:213, house_sales_dataset_36:148, house_sales_dataset_37:139, house_sales_dataset_38:224, house_sales_dataset_39:160, house_sales_dataset_40:140, house_sales_dataset_41:158, house_sales_dataset_42:281, house_sales_dataset_43:220, house_sales_dataset_44:142, house_sales_dataset_45:223, house_sales_dataset_46:165, house_sales_dataset_47:255, house_sales_dataset_48:235, house_sales_dataset_49:206, house_sales_dataset_50:247",
+    "calls": [
+      {
+        "offset": 0,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 500,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 1000,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 1500,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 2000,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 2500,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 3000,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 3500,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 4000,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 4500,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 5000,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 5500,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 6000,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 6500,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 7000,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 7500,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 8000,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 8500,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 9000,
+        "attempt": 1,
+        "status": 200
+      },
+      {
+        "offset": 9500,
+        "attempt": 1,
+        "status": 200
+      }
+    ],
+    "rows": 9920,
+    "columns": 21,
+    "column_names": [
+      "id",
+      "formattedAddress",
+      "city",
+      "state",
+      "zipCode",
+      "propertyType",
+      "bedrooms",
+      "bathrooms",
+      "squareFootage",
+      "lotSize",
+      "yearBuilt",
+      "price",
+      "listedDate",
+      "daysOnMarket",
+      "status",
+      "floors",
+      "waterfront",
+      "view",
+      "condition",
+      "grade",
+      "squareFootageAbove"
+    ],
+    "dtypes": {
+      "id": "str",
+      "formattedAddress": "str",
+      "city": "str",
+      "state": "str",
+      "zipCode": "str",
+      "propertyType": "str",
+      "bedrooms": "int64",
+      "bathrooms": "float64",
+      "squareFootage": "int64",
+      "lotSize": "int64",
+      "yearBuilt": "int64",
+      "price": "float64",
+      "listedDate": "str",
+      "daysOnMarket": "int64",
+      "status": "str",
+      "floors": "float64",
+      "waterfront": "int64",
+      "view": "int64",
+      "condition": "int64",
+      "grade": "int64",
+      "squareFootageAbove": "int64"
+    },
+    "missing_values": 0,
+    "missing_by_column": {},
+    "duplicate_rows": 0,
+    "duplicate_ids": 0,
+    "columns_absent_in_response": [],
+    "sample": [
+      {
+        "id": "921059132",
+        "formattedAddress": "House 921059132, Seattle, WA 98092",
+        "city": "Seattle",
+        "state": "WA",
+        "zipCode": "98092",
+        "propertyType": "Single Family",
+        "bedrooms": "3",
+        "bathrooms": "2.0",
+        "squareFootage": "1680",
+        "lotSize": "81893",
+        "yearBuilt": "1991",
+        "price": "350000.0",
+        "listedDate": "2014-08-13T00:00:00.000Z",
+        "daysOnMarket": "54",
+        "status": "Sold",
+        "floors": "1.0",
+        "waterfront": "0",
+        "view": "0",
+        "condition": "3",
+        "grade": "7",
+        "squareFootageAbove": "1680"
+      },
+      {
+        "id": "3356407665",
+        "formattedAddress": "House 3356407665, Seattle, WA 98001",
+        "city": "Seattle",
+        "state": "WA",
+        "zipCode": "98001",
+        "propertyType": "Single Family",
+        "bedrooms": "3",
+        "bathrooms": "1.75",
+        "squareFootage": "1330",
+        "lotSize": "16000",
+        "yearBuilt": "1978",
+        "price": "180000.0",
+        "listedDate": "2014-09-24T00:00:00.000Z",
+        "daysOnMarket": "52",
+        "status": "Sold",
+        "floors": "1.0",
+        "waterfront": "0",
+        "view": "0",
+        "condition": "3",
+        "grade": "7",
+        "squareFootageAbove": "1330"
+      },
+      {
+        "id": "1853200080",
+        "formattedAddress": "House 1853200080, Seattle, WA 98034",
+        "city": "Seattle",
+        "state": "WA",
+        "zipCode": "98034",
+        "propertyType": "Single Family",
+        "bedrooms": "2",
+        "bathrooms": "1.0",
+        "squareFootage": "1620",
+        "lotSize": "9205",
+        "yearBuilt": "1921",
+        "price": "350000.0",
+        "listedDate": "2014-06-19T00:00:00.000Z",
+        "daysOnMarket": "92",
+        "status": "Sold",
+        "floors": "1.0",
+        "waterfront": "0",
+        "view": "0",
+        "condition": "5",
+        "grade": "6",
+        "squareFootageAbove": "850"
+      },
+      {
+        "id": "5469502170",
+        "formattedAddress": "House 5469502170, Seattle, WA 98042",
+        "city": "Seattle",
+        "state": "WA",
+        "zipCode": "98042",
+        "propertyType": "Single Family",
+        "bedrooms": "4",
+        "bathrooms": "2.0",
+        "squareFootage": "2760",
+        "lotSize": "21465",
+        "yearBuilt": "1979",
+        "price": "459950.0",
+        "listedDate": "2015-04-14T00:00:00.000Z",
+        "daysOnMarket": "3",
+        "status": "Sold",
+        "floors": "1.0",
+        "waterfront": "0",
+        "view": "0",
+        "condition": "4",
+        "grade": "9",
+        "squareFootageAbove": "2120"
+      },
+      {
+        "id": "7215730070",
+        "formattedAddress": "House 7215730070, Seattle, WA 98075",
+        "city": "Seattle",
+        "state": "WA",
+        "zipCode": "98075",
+        "propertyType": "Single Family",
+        "bedrooms": "5",
+        "bathrooms": "3.0",
+        "squareFootage": "2970",
+        "lotSize": "6500",
+        "yearBuilt": "2000",
+        "price": "680000.0",
+        "listedDate": "2014-09-11T00:00:00.000Z",
+        "daysOnMarket": "13",
+        "status": "Sold",
+        "floors": "2.0",
+        "waterfront": "0",
+        "view": "0",
+        "condition": "3",
+        "grade": "9",
+        "squareFootageAbove": "2970"
+      },
+      {
+        "id": "8956000120",
+        "formattedAddress": "House 8956000120, Seattle, WA 98027",
+        "city": "Seattle",
+        "state": "WA",
+        "zipCode": "98027",
+        "propertyType": "Single Family",
+        "bedrooms": "4",
+        "bathrooms": "2.75",
+        "squareFootage": "2450",
+        "lotSize": "4187",
+        "yearBuilt": "2010",
+        "price": "735000.0",
+        "listedDate": "2014-06-14T00:00:00.000Z",
+        "daysOnMarket": "44",
+        "status": "Sold",
+        "floors": "2.0",
+        "waterfront": "0",
+        "view": "2",
+        "condition": "3",
+        "grade": "8",
+        "squareFootageAbove": "2450"
+      },
+      {
+        "id": "3222079136",
+        "formattedAddress": "House 3222079136, Seattle, WA 98010",
+        "city": "Seattle",
+        "state": "WA",
+        "zipCode": "98010",
+        "propertyType": "Single Family",
+        "bedrooms": "3",
+        "bathrooms": "1.75",
+        "squareFootage": "1200",
+        "lotSize": "55321",
+        "yearBuilt": "1977",
+        "price": "213000.0",
+        "listedDate": "2014-08-18T00:00:00.000Z",
+        "daysOnMarket": "102",
+        "status": "Sold",
+        "floors": "1.5",
+        "waterfront": "0",
+        "view": "0",
+        "condition": "5",
+        "grade": "7",
+        "squareFootageAbove": "1200"
+      },
+      {
+        "id": "9212900820",
+        "formattedAddress": "House 9212900820, Seattle, WA 98115",
+        "city": "Seattle",
+        "state": "WA",
+        "zipCode": "98115",
+        "propertyType": "Single Family",
+        "bedrooms": "2",
+        "bathrooms": "2.0",
+        "squareFootage": "1170",
+        "lotSize": "8251",
+        "yearBuilt": "1941",
+        "price": "393820.0",
+        "listedDate": "2014-08-28T00:00:00.000Z",
+        "daysOnMarket": "92",
+        "status": "Sold",
+        "floors": "1.0",
+        "waterfront": "0",
+        "view": "0",
+        "condition": "3",
+        "grade": "7",
+        "squareFootageAbove": "1170"
+      },
+      {
+        "id": "3343901183",
+        "formattedAddress": "House 3343901183, Seattle, WA 98056",
+        "city": "Seattle",
+        "state": "WA",
+        "zipCode": "98056",
+        "propertyType": "Single Family",
+        "bedrooms": "3",
+        "bathrooms": "1.0",
+        "squareFootage": "1600",
+        "lotSize": "7324",
+        "yearBuilt": "1958",
+        "price": "340000.0",
+        "listedDate": "2014-07-09T00:00:00.000Z",
+        "daysOnMarket": "69",
+        "status": "Sold",
+        "floors": "1.0",
+        "waterfront": "0",
+        "view": "0",
+        "condition": "4",
+        "grade": "7",
+        "squareFootageAbove": "1600"
+      },
+      {
+        "id": "7011200515",
+        "formattedAddress": "House 7011200515, Seattle, WA 98119",
+        "city": "Seattle",
+        "state": "WA",
+        "zipCode": "98119",
+        "propertyType": "Single Family",
+        "bedrooms": "4",
+        "bathrooms": "1.75",
+        "squareFootage": "1920",
+        "lotSize": "3600",
+        "yearBuilt": "1907",
+        "price": "870000.0",
+        "listedDate": "2014-11-12T00:00:00.000Z",
+        "daysOnMarket": "77",
+        "status": "Sold",
+        "floors": "2.0",
+        "waterfront": "0",
+        "view": "0",
+        "condition": "4",
+        "grade": "8",
+        "squareFootageAbove": "1920"
+      }
+    ]
+  },
+  "transform": {
+    "rows_in": 9920,
+    "rows_out": 9920,
+    "columns_in": 21,
+    "columns_out": 24,
+    "log": [
+      {
+        "step": "Fix data types",
+        "action": "listed_date -> datetime, zip_code -> text, 13 columns -> numbers (0 unreadable values became missing)",
+        "reason": "Dates must be real dates and prices real numbers; a zip code is a label, so averaging it makes no sense.",
+        "rows_before": 9920,
+        "rows_after": 9920
+      },
+      {
+        "step": "Remove duplicate rows",
+        "action": "Removed 0 identical rows",
+        "reason": "Exact copies add no information and would bias the statistics.",
+        "rows_before": 9920,
+        "rows_after": 9920
+      },
+      {
+        "step": "Remove duplicate ids",
+        "action": "Removed 0 rows with a repeated listing id",
+        "reason": "The id identifies a house listing. Source CSVs may contain the same listing more than once, so keep one copy per ID to avoid counting the same house repeatedly.",
+        "rows_before": 9920,
+        "rows_after": 9920
+      },
+      {
+        "step": "Drop rows missing key fields",
+        "action": "Dropped 0 rows with no id, price, square_footage, listed_date",
+        "reason": "These values cannot be guessed; without them the row is useless.",
+        "rows_before": 9920,
+        "rows_after": 9920
+      },
+      {
+        "step": "Fill other missing values",
+        "action": "Filled 0 cells (median for numbers, most common value for text)",
+        "reason": "Small gaps are filled with a typical value so the row can still be used.",
+        "rows_before": 9920,
+        "rows_after": 9920
+      },
+      {
+        "step": "Add features",
+        "action": "Added property_age and price_per_sqft",
+        "reason": "Useful for EDA now and as model inputs in a later phase.",
+        "rows_before": 9920,
+        "rows_after": 9920
+      },
+      {
+        "step": "Flag price outliers (IQR)",
+        "action": "524 rows flagged, NOT removed",
+        "reason": "Expensive homes are real listings. Flagging keeps them; only impossible values are rejected in the validation step.",
+        "rows_before": 9920,
+        "rows_after": 9920
+      }
+    ]
+  },
+  "validate": {
+    "checked": 9920,
+    "passed": 9919,
+    "failed": 1,
+    "errors_by_field": {
+      "bedrooms": 1
+    },
+    "rules": [
+      {
+        "field": "id",
+        "type": "str",
+        "constraints": "MinLen(min_length=1)"
+      },
+      {
+        "field": "address",
+        "type": "str",
+        "constraints": "MinLen(min_length=1)"
+      },
+      {
+        "field": "city",
+        "type": "str",
+        "constraints": "MinLen(min_length=1)"
+      },
+      {
+        "field": "state",
+        "type": "str",
+        "constraints": "MinLen(min_length=2), MaxLen(max_length=2)"
+      },
+      {
+        "field": "zip_code",
+        "type": "str",
+        "constraints": "pattern='^\\\\d{5}$'"
+      },
+      {
+        "field": "property_type",
+        "type": "str",
+        "constraints": "MinLen(min_length=1)"
+      },
+      {
+        "field": "bedrooms",
+        "type": "int",
+        "constraints": "Ge(ge=0), Le(le=20)"
+      },
+      {
+        "field": "bathrooms",
+        "type": "float",
+        "constraints": "Ge(ge=0), Le(le=20)"
+      },
+      {
+        "field": "square_footage",
+        "type": "int",
+        "constraints": "Gt(gt=0), Le(le=100000)"
+      },
+      {
+        "field": "lot_size",
+        "type": "int",
+        "constraints": "Ge(ge=0)"
+      },
+      {
+        "field": "year_built",
+        "type": "int",
+        "constraints": "Ge(ge=1800), Le(le=2028)"
+      },
+      {
+        "field": "price",
+        "type": "float",
+        "constraints": "Gt(gt=0)"
+      },
+      {
+        "field": "listed_date",
+        "type": "datetime",
+        "constraints": "type check only"
+      },
+      {
+        "field": "days_on_market",
+        "type": "int",
+        "constraints": "Ge(ge=0)"
+      },
+      {
+        "field": "status",
+        "type": "str",
+        "constraints": "MinLen(min_length=1)"
+      },
+      {
+        "field": "floors",
+        "type": "float",
+        "constraints": "Ge(ge=1), Le(le=10)"
+      },
+      {
+        "field": "waterfront",
+        "type": "int",
+        "constraints": "Ge(ge=0), Le(le=1)"
+      },
+      {
+        "field": "view",
+        "type": "int",
+        "constraints": "Ge(ge=0), Le(le=4)"
+      },
+      {
+        "field": "condition",
+        "type": "int",
+        "constraints": "Ge(ge=1), Le(le=5)"
+      },
+      {
+        "field": "grade",
+        "type": "int",
+        "constraints": "Ge(ge=1), Le(le=13)"
+      },
+      {
+        "field": "square_footage_above",
+        "type": "int",
+        "constraints": "Gt(gt=0), Le(le=100000)"
+      }
+    ]
+  },
+  "load": {
+    "rows_loaded": 9919,
+    "rows_rejected": 1,
+    "csv_file": "cleaned_listings.csv",
+    "rejected_file": "rejected_records.csv"
+  },
+  "seconds": 4.74
+}

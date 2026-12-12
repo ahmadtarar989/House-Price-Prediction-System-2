@@ -1,0 +1,2 @@
+id,address,city,state,zip_code,property_type,bedrooms,bathrooms,square_footage,lot_size,year_built,price,listed_date,days_on_market,status,floors,waterfront,view,condition,grade,square_footage_above,property_age,price_per_sqft,price_outlier,error_reason
+2402100895,"House 2402100895, Seattle, WA 98103",Seattle,WA,98103,Single Family,33,1.75,1620,6000,1947,640000.0,2014-06-25,96,Sold,1.0,0,0,5,7,1040,67,395.06,0,bedrooms: Input should be less than or equal to 20 (got 33)

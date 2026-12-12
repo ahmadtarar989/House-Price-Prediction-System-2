@@ -1,0 +1,12 @@
+pandas
+numpy
+pydantic
+pydantic-settings
+requests
+matplotlib
+plotly
+streamlit>=1.40
+fastapi
+uvicorn
+scikit-learn>=1.3
+joblib
